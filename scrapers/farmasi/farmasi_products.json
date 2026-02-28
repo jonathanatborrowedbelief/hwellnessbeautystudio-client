@@ -1,0 +1,1504 @@
+{
+  "products": [
+    {
+      "id": "farmasi-0",
+      "slug": "matte-liquid-lipstick-fall-edition---nova",
+      "name": "Matte Liquid Lipstick Fall Edition - Nova",
+      "price": "$21.90",
+      "salePrice": "",
+      "description": "1001925",
+      "shortDescription": "1001925...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-1",
+      "slug": "glowy-peptide-lip-balm-frosted-pink",
+      "name": "Glowy Peptide Lip Balm Frosted Pink",
+      "price": "$22.90",
+      "salePrice": "",
+      "description": "1002605",
+      "shortDescription": "1002605...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-2",
+      "slug": "double-lash-extend-mascara",
+      "name": "Double Lash Extend Mascara",
+      "price": "$26.90",
+      "salePrice": "",
+      "description": "Subscription Eligible 1301518",
+      "shortDescription": "Subscription Eligible 1301518...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-3",
+      "slug": "vfx-pro-camera-ready-foundation-00-alabaster",
+      "name": "VFX PRO Camera Ready Foundation 00 Alabaster",
+      "price": "$39.90",
+      "salePrice": "",
+      "description": "1002023",
+      "shortDescription": "1002023...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-4",
+      "slug": "dr.-c.-tuna-cleansing-balm",
+      "name": "Dr. C. Tuna Cleansing Balm",
+      "price": "$47.50",
+      "salePrice": "",
+      "description": "1000649",
+      "shortDescription": "1000649...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-5",
+      "slug": "brow-setting-wax",
+      "name": "Brow Setting Wax",
+      "price": "$23.90",
+      "salePrice": "",
+      "description": "1000930",
+      "shortDescription": "1000930...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-6",
+      "slug": "eyebrow-mascara---medium-brown-02",
+      "name": "Eyebrow Mascara - Medium Brown 02",
+      "price": "$20.90",
+      "salePrice": "",
+      "description": "1001336",
+      "shortDescription": "1001336...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-7",
+      "slug": "bb-powder-01-cool-light",
+      "name": "BB Powder 01 Cool Light",
+      "price": "$32.90",
+      "salePrice": "",
+      "description": "1001346",
+      "shortDescription": "1001346...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-8",
+      "slug": "vfx-pro-liquid-concealer-01",
+      "name": "VFX Pro Liquid Concealer 01",
+      "price": "$22.90",
+      "salePrice": "",
+      "description": "1001375",
+      "shortDescription": "1001375...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-9",
+      "slug": "creamy-lipstick---01-country-rose",
+      "name": "Creamy Lipstick - 01 Country Rose",
+      "price": "$19.50",
+      "salePrice": "",
+      "description": "1001387",
+      "shortDescription": "1001387...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-10",
+      "slug": "ultimate-shine-lip-gloss---crystal-sparkle-03",
+      "name": "Ultimate Shine Lip Gloss - Crystal Sparkle 03",
+      "price": "$23.90",
+      "salePrice": "",
+      "description": "1001405",
+      "shortDescription": "1001405...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-11",
+      "slug": "matte-liquid-lipstick---01-perfect-rose",
+      "name": "Matte Liquid Lipstick - 01 Perfect Rose",
+      "price": "$21.90",
+      "salePrice": "",
+      "description": "1001409",
+      "shortDescription": "1001409...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-12",
+      "slug": "absolute-super-elixir",
+      "name": "Absolute Super Elixir",
+      "price": "$90.00",
+      "salePrice": "",
+      "description": "Subscription Eligible 1000991",
+      "shortDescription": "Subscription Eligible 1000991...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-13",
+      "slug": "nutriplus-l-carnitine-shot",
+      "name": "Nutriplus L-Carnitine Shot",
+      "price": "$60.00",
+      "salePrice": "",
+      "description": "1001597",
+      "shortDescription": "1001597...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-14",
+      "slug": "beauty-booster-collagen---unflavored-(250gr)",
+      "name": "Beauty Booster Collagen - Unflavored (250gr)",
+      "price": "$95.00",
+      "salePrice": "",
+      "description": "Subscription Eligible 1001139",
+      "shortDescription": "Subscription Eligible 1001139...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-15",
+      "slug": "nutriplus-coffee-with-chicory-and-collagen-blend",
+      "name": "Nutriplus Coffee with Chicory and Collagen Blend",
+      "price": "$35.00",
+      "salePrice": "",
+      "description": "Subscription Eligible 9000852",
+      "shortDescription": "Subscription Eligible 9000852...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-16",
+      "slug": "nutriplus-gummies---apple-cider-vinegar",
+      "name": "Nutriplus Gummies - Apple Cider Vinegar",
+      "price": "$40.00",
+      "salePrice": "",
+      "description": "1001643",
+      "shortDescription": "1001643...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-17",
+      "slug": "dr.-c.-tuna-vitamin-c-glow-serum",
+      "name": "Dr. C. Tuna Vitamin C Glow Serum",
+      "price": "$65.00",
+      "salePrice": "",
+      "description": "1002167",
+      "shortDescription": "1002167...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-18",
+      "slug": "matte-liquid-lipstick---07-money-maker",
+      "name": "Matte Liquid Lipstick - 07 Money Maker",
+      "price": "$21.90",
+      "salePrice": "",
+      "description": "1001415",
+      "shortDescription": "1001415...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-19",
+      "slug": "dr.-c.-tuna-aqua-sheet-mask-set-of-10",
+      "name": "Dr. C. Tuna Aqua Sheet Mask Set of 10",
+      "price": "$49.00",
+      "salePrice": "",
+      "description": "1002252",
+      "shortDescription": "1002252...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-20",
+      "slug": "dr.-c.-tuna-lumi-radiance-sheet-mask-set-of-10",
+      "name": "Dr. C. Tuna Lumi Radiance Sheet Mask Set of 10",
+      "price": "$49.00",
+      "salePrice": "",
+      "description": "1002253",
+      "shortDescription": "1002253...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-21",
+      "slug": "reviving-bundle-($82.7-value)",
+      "name": "Reviving Bundle ($82.7 value)",
+      "price": "$67.50",
+      "salePrice": "",
+      "description": "Subscription Eligible PK90352",
+      "shortDescription": "Subscription Eligible PK90352...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-22",
+      "slug": "midnight-touch-set",
+      "name": "Midnight Touch Set",
+      "price": "$78.00",
+      "salePrice": "",
+      "description": "Out of Stock PK91487",
+      "shortDescription": "Out of Stock PK91487...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-23",
+      "slug": "nutriplus-electrolyte-drink-mix-(set-of-2)",
+      "name": "Nutriplus Electrolyte Drink Mix (Set of 2)",
+      "price": "$38.50",
+      "salePrice": "",
+      "description": "PK91554",
+      "shortDescription": "PK91554...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-24",
+      "slug": "nutriplus-glow-up---chocolate-flavor",
+      "name": "Nutriplus Glow Up - Chocolate Flavor",
+      "price": "$120.00",
+      "salePrice": "",
+      "description": "PK91578",
+      "shortDescription": "PK91578...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-25",
+      "slug": "triple-power",
+      "name": "Triple Power",
+      "price": "$65.00",
+      "salePrice": "",
+      "description": "PK91694",
+      "shortDescription": "PK91694...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-26",
+      "slug": "masculine-set",
+      "name": "Masculine Set",
+      "price": "$115.00",
+      "salePrice": "",
+      "description": "PK91742",
+      "shortDescription": "PK91742...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-27",
+      "slug": "dr.-c.-tuna-age-reversist-all-night-beauty-mask",
+      "name": "Dr. C. Tuna Age Reversist All Night Beauty Mask",
+      "price": "$65.00",
+      "salePrice": "",
+      "description": "1000269",
+      "shortDescription": "1000269...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-28",
+      "slug": "dr.-c.-tuna-age-reversist-beauty-essence-tonic",
+      "name": "Dr. C. Tuna Age Reversist Beauty Essence Tonic",
+      "price": "$45.00",
+      "salePrice": "",
+      "description": "Subscription Eligible 1000270",
+      "shortDescription": "Subscription Eligible 1000270...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-29",
+      "slug": "dr.-c.-tuna-age-reversist-exfoliating-cleanser",
+      "name": "Dr. C. Tuna Age Reversist Exfoliating Cleanser",
+      "price": "$45.00",
+      "salePrice": "",
+      "description": "Subscription Eligible 1000276",
+      "shortDescription": "Subscription Eligible 1000276...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-30",
+      "slug": "dr.-c.-tuna-age-reversist-eye-cream",
+      "name": "Dr. C. Tuna Age Reversist Eye Cream",
+      "price": "$37.50",
+      "salePrice": "",
+      "description": "1000273",
+      "shortDescription": "1000273...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-31",
+      "slug": "dr.-c.-tuna-age-reversist-instant-perfecting-cream",
+      "name": "Dr. C. Tuna Age Reversist Instant Perfecting Cream",
+      "price": "$65.00",
+      "salePrice": "",
+      "description": "1000275",
+      "shortDescription": "1000275...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-32",
+      "slug": "dr.-c.-tuna-age-reversist-rich-moisturizer",
+      "name": "Dr. C. Tuna Age Reversist Rich Moisturizer",
+      "price": "$45.00",
+      "salePrice": "",
+      "description": "1000271",
+      "shortDescription": "1000271...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-33",
+      "slug": "dr.-c.-tuna-age-reversist-serum",
+      "name": "Dr. C. Tuna Age Reversist Serum",
+      "price": "$70.00",
+      "salePrice": "",
+      "description": "Subscription Eligible 1000272",
+      "shortDescription": "Subscription Eligible 1000272...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-34",
+      "slug": "dr.-c.-tuna-aqua-boosting-hydra-drops",
+      "name": "Dr. C. Tuna Aqua Boosting Hydra Drops",
+      "price": "$55.00",
+      "salePrice": "",
+      "description": "1000266",
+      "shortDescription": "1000266...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-35",
+      "slug": "dr.-c.-tuna-aqua-hydrating-cream",
+      "name": "Dr. C. Tuna Aqua Hydrating Cream",
+      "price": "$55.00",
+      "salePrice": "",
+      "description": "1000267",
+      "shortDescription": "1000267...",
+      "images": [],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-36",
+      "slug": "ink-liner-black",
+      "name": "Ink Liner Black",
+      "price": "$0.00",
+      "salePrice": "",
+      "description": "Precision tip control, Smudge-resistant wear",
+      "shortDescription": "Precision tip control, Smudge-resistant wear...",
+      "images": [
+        "https://content.farmasi.com/en-US/Slider/968beef2-1c87-4f91-834a-c7a1b3a70c0e.webp"
+      ],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-37",
+      "slug": "lip-oil-transparent",
+      "name": "Lip Oil Transparent",
+      "price": "$0.00",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasi.com/en-US/Slider/702c9cdc-b7de-4aa7-a869-e0c5c9e6575a.webp"
+      ],
+      "category": "self-care",
+      "tags": [
+        "farmasi",
+        "self-care"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-38",
+      "slug": "matte-liquid-lipstick-fall-edition---nova",
+      "name": "Matte Liquid Lipstick Fall Edition - Nova",
+      "price": "$21.90",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1001925_400.webp?ver=202409031637",
+        "https://content.farmasius.com/Product/1001925_400_2.webp?ver=202409031637"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-39",
+      "slug": "glowy-peptide-lip-balm-frosted-pink",
+      "name": "Glowy Peptide Lip Balm Frosted Pink",
+      "price": "$22.90",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1002605_400.webp?ver=202512221429",
+        "https://content.farmasius.com/Product/1002605_400_2.webp?ver=202511101809",
+        "https://content.farmasius.com/Product/1002605_400_3.webp?ver=202511101809",
+        "https://content.farmasius.com/Product/1002605_400_4.webp?ver=202511101809"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-40",
+      "slug": "double-lash-extend-mascara",
+      "name": "Double Lash Extend Mascara",
+      "price": "$26.90",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1301518_400.webp?ver=202404011953"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-41",
+      "slug": "vfx-pro-camera-ready-foundation-00-alabaster",
+      "name": "VFX PRO Camera Ready Foundation 00 Alabaster",
+      "price": "$39.90",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1002023_400.webp?ver=202410312120",
+        "https://content.farmasius.com/Product/1002023_400_2.webp?ver=202412261627",
+        "https://content.farmasius.com/Product/1002023_400_3.webp?ver=202410312120"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-42",
+      "slug": "dr.-c.-tuna-cleansing-balm",
+      "name": "Dr. C. Tuna Cleansing Balm",
+      "price": "$47.50",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1000649_400.webp?ver=202412132127",
+        "https://content.farmasius.com/Product/1000649_400_2.webp?ver=202409262219",
+        "https://content.farmasius.com/Product/1000649_400_3.webp?ver=202409262219"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-43",
+      "slug": "brow-setting-wax",
+      "name": "Brow Setting Wax",
+      "price": "$23.90",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1000930_400.webp?ver=202302141520",
+        "https://content.farmasius.com/Product/1000930_400_2.webp?ver=202302141520",
+        "https://content.farmasius.com/Product/1000930_400_3.webp?ver=202302141520"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-44",
+      "slug": "eyebrow-mascara---medium-brown-02",
+      "name": "Eyebrow Mascara - Medium Brown 02",
+      "price": "$20.90",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1001336_400.webp?ver=202310031642",
+        "https://content.farmasius.com/Product/1001336_400_2.webp?ver=202310031642"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-45",
+      "slug": "bb-powder-01-cool-light",
+      "name": "BB Powder 01 Cool Light",
+      "price": "$32.90",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1001346_400.webp?ver=202310031439"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-46",
+      "slug": "vfx-pro-liquid-concealer-01",
+      "name": "VFX Pro Liquid Concealer 01",
+      "price": "$22.90",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1001375_400.webp?ver=202410241532",
+        "https://content.farmasius.com/Product/1001375_400_2.webp?ver=202412261956"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-47",
+      "slug": "creamy-lipstick---01-country-rose",
+      "name": "Creamy Lipstick - 01 Country Rose",
+      "price": "$19.50",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1001387_400.webp?ver=202310031356"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-48",
+      "slug": "ultimate-shine-lip-gloss---crystal-sparkle-03",
+      "name": "Ultimate Shine Lip Gloss - Crystal Sparkle 03",
+      "price": "$23.90",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1001405_400.webp?ver=202310031415",
+        "https://content.farmasius.com/Product/1001405_400_2.webp?ver=202310031413",
+        "https://content.farmasius.com/Product/1001405_400_3.webp?ver=202310031413"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-49",
+      "slug": "matte-liquid-lipstick---01-perfect-rose",
+      "name": "Matte Liquid Lipstick - 01 Perfect Rose",
+      "price": "$21.90",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1001409_400.webp?ver=202410071853",
+        "https://content.farmasius.com/Product/1001409_400_2.webp?ver=202412261606",
+        "https://content.farmasius.com/Product/1001409_400_3.webp?ver=202410071853"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-50",
+      "slug": "absolute-super-elixir",
+      "name": "Absolute Super Elixir",
+      "price": "$90.00",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1000991_400.webp?ver=202412051418",
+        "https://content.farmasius.com/Product/1000991_400_2.webp?ver=202412051418"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-51",
+      "slug": "nutriplus-l-carnitine-shot",
+      "name": "Nutriplus L-Carnitine Shot",
+      "price": "$60.00",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1001597_400.webp?ver=202409132109",
+        "https://content.farmasius.com/Product/1001597_400_2.webp?ver=202409132109",
+        "https://content.farmasius.com/Product/1001597_400_3.webp?ver=202409132109"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-52",
+      "slug": "beauty-booster-collagen---unflavored-(250gr)",
+      "name": "Beauty Booster Collagen - Unflavored (250gr)",
+      "price": "$95.00",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1001139_400.webp?ver=202409161752",
+        "https://content.farmasius.com/Product/1001139_400_2.webp?ver=202409161752"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-53",
+      "slug": "nutriplus-coffee-with-chicory-and-collagen-blend",
+      "name": "Nutriplus Coffee with Chicory and Collagen Blend",
+      "price": "$35.00",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/9000852_400.webp?ver=202409190009",
+        "https://content.farmasius.com/Product/9000852_400_2.webp?ver=202409190009"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-54",
+      "slug": "nutriplus-gummies---apple-cider-vinegar",
+      "name": "Nutriplus Gummies - Apple Cider Vinegar",
+      "price": "$40.00",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1001643_400.webp?ver=202409230138",
+        "https://content.farmasius.com/Product/1001643_400_2.webp?ver=202409230138"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-55",
+      "slug": "double-lash-extend-mascara",
+      "name": "Double Lash Extend Mascara",
+      "price": "$26.90",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1301518_400.webp?ver=202404011953"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-56",
+      "slug": "vfx-pro-camera-ready-foundation-00-alabaster",
+      "name": "VFX PRO Camera Ready Foundation 00 Alabaster",
+      "price": "$39.90",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1002023_400.webp?ver=202410312120",
+        "https://content.farmasius.com/Product/1002023_400_2.webp?ver=202412261627",
+        "https://content.farmasius.com/Product/1002023_400_3.webp?ver=202410312120"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-57",
+      "slug": "dr.-c.-tuna-vitamin-c-glow-serum",
+      "name": "Dr. C. Tuna Vitamin C Glow Serum",
+      "price": "$65.00",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1002167_400.webp?ver=202412041437",
+        "https://content.farmasius.com/Product/1002167_400_2.webp?ver=202412041437",
+        "https://content.farmasius.com/Product/1002167_400_3.webp?ver=202412041437"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-58",
+      "slug": "matte-liquid-lipstick---07-money-maker",
+      "name": "Matte Liquid Lipstick - 07 Money Maker",
+      "price": "$21.90",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1001415_400.webp?ver=202309251012",
+        "https://content.farmasius.com/Product/1001415_400_2.webp?ver=202412261644"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-59",
+      "slug": "dr.-c.-tuna-aqua-sheet-mask-set-of-10",
+      "name": "Dr. C. Tuna Aqua Sheet Mask Set of 10",
+      "price": "$49.00",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1002252_400.webp?ver=202503191912"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-60",
+      "slug": "dr.-c.-tuna-lumi-radiance-sheet-mask-set-of-10",
+      "name": "Dr. C. Tuna Lumi Radiance Sheet Mask Set of 10",
+      "price": "$49.00",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1002253_400.webp?ver=202503191913"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-61",
+      "slug": "reviving-bundle-($82.7-value)",
+      "name": "Reviving Bundle ($82.7 value)",
+      "price": "$67.50",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-62",
+      "slug": "midnight-touch-set",
+      "name": "Midnight Touch Set",
+      "price": "$78.00",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-63",
+      "slug": "nutriplus-electrolyte-drink-mix-(set-of-2)",
+      "name": "Nutriplus Electrolyte Drink Mix (Set of 2)",
+      "price": "$38.50",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-64",
+      "slug": "nutriplus-glow-up---chocolate-flavor",
+      "name": "Nutriplus Glow Up - Chocolate Flavor",
+      "price": "$120.00",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-65",
+      "slug": "triple-power",
+      "name": "Triple Power",
+      "price": "$65.00",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-66",
+      "slug": "masculine-set",
+      "name": "Masculine Set",
+      "price": "$115.00",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-67",
+      "slug": "absolute-super-elixir",
+      "name": "Absolute Super Elixir",
+      "price": "$90.00",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1000991_400.webp?ver=202412051418",
+        "https://content.farmasius.com/Product/1000991_400_2.webp?ver=202412051418"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-68",
+      "slug": "dr.-c.-tuna-age-reversist-all-night-beauty-mask",
+      "name": "Dr. C. Tuna Age Reversist All Night Beauty Mask",
+      "price": "$65.00",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1000269_400.webp?ver=202412042018",
+        "https://content.farmasius.com/Product/1000269_400_2.webp?ver=202307212012",
+        "https://content.farmasius.com/Product/1000269_400_3.webp?ver=202510271429"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-69",
+      "slug": "dr.-c.-tuna-age-reversist-beauty-essence-tonic",
+      "name": "Dr. C. Tuna Age Reversist Beauty Essence Tonic",
+      "price": "$45.00",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1000270_400.webp?ver=202412042017",
+        "https://content.farmasius.com/Product/1000270_400_2.webp?ver=202412042017"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-70",
+      "slug": "dr.-c.-tuna-age-reversist-exfoliating-cleanser",
+      "name": "Dr. C. Tuna Age Reversist Exfoliating Cleanser",
+      "price": "$45.00",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1000276_400.webp?ver=202411181853"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-71",
+      "slug": "dr.-c.-tuna-age-reversist-eye-cream",
+      "name": "Dr. C. Tuna Age Reversist Eye Cream",
+      "price": "$37.50",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1000273_400.webp?ver=202401161802"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-72",
+      "slug": "dr.-c.-tuna-age-reversist-instant-perfecting-cream",
+      "name": "Dr. C. Tuna Age Reversist Instant Perfecting Cream",
+      "price": "$65.00",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1000275_400.webp?ver=202412042027",
+        "https://content.farmasius.com/Product/1000275_400_2.webp?ver=202412042027",
+        "https://content.farmasius.com/Product/1000275_400_3.webp?ver=202504292112"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-73",
+      "slug": "dr.-c.-tuna-age-reversist-rich-moisturizer",
+      "name": "Dr. C. Tuna Age Reversist Rich Moisturizer",
+      "price": "$45.00",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1000271_400.webp?ver=202412042029",
+        "https://content.farmasius.com/Product/1000271_400_2.webp?ver=202412042028"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-74",
+      "slug": "dr.-c.-tuna-age-reversist-serum",
+      "name": "Dr. C. Tuna Age Reversist Serum",
+      "price": "$70.00",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1000272_400.webp?ver=202411181855"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-75",
+      "slug": "dr.-c.-tuna-aqua-boosting-hydra-drops",
+      "name": "Dr. C. Tuna Aqua Boosting Hydra Drops",
+      "price": "$55.00",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1000266_400.webp?ver=202209231117"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    },
+    {
+      "id": "farmasi-76",
+      "slug": "dr.-c.-tuna-aqua-hydrating-cream",
+      "name": "Dr. C. Tuna Aqua Hydrating Cream",
+      "price": "$55.00",
+      "salePrice": "",
+      "description": "",
+      "shortDescription": "",
+      "images": [
+        "https://content.farmasius.com/Product/1000267_400.webp?ver=202412132108",
+        "https://content.farmasius.com/Product/1000267_400_2.webp?ver=202504292111"
+      ],
+      "category": "men",
+      "tags": [
+        "farmasi",
+        "men"
+      ],
+      "inStock": true,
+      "features": [],
+      "ingredients": []
+    }
+  ],
+  "categories": [
+    "makeup",
+    "skin-care",
+    "nutrition",
+    "self-care",
+    "hair-care",
+    "men"
+  ],
+  "totalProducts": 77
+}
